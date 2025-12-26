@@ -1,0 +1,143 @@
+/* =========================
+   Global Styles
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* =========================
+   Login Box
+========================= */
+.login-box {
+    background-color: #1f2a40;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+}
+
+/* Demo credentials box */
+.credentials {
+    background-color: #273c5a;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.credentials code {
+    background: #000;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #00ffcc;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #00c6ff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-box button:hover {
+    background-color: #00a6d6;
+}
+
+/* =========================
+   Dashboard Section
+========================= */
+.section {
+    width: 90%;
+    max-width: 900px;
+    background-color: #1f2a40;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Hide elements initially */
+.hidden {
+    display: none;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   Cards
+========================= */
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    flex: 1;
+    background-color: #273c5a;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+/* =========================
+   Chart
+========================= */
+canvas {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+    }
+}

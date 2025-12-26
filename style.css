@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+.header {
+    background: linear-gradient(135deg, #0a3d62, #1e90ff);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: #1e272e;
+    padding: 12px;
+    flex-wrap: wrap;
+}
+
+.nav button,
+.nav .admin-link {
+    background-color: #00a8ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav button:hover,
+.nav .admin-link:hover {
+    background-color: #0097e6;
+}
+
+
+.search {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.search input {
+    width: 70%;
+    max-width: 500px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+
+.section {
+    padding: 30px 20px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0a3d62;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #1e90ff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14.5px;
+    margin-bottom: 6px;
+}
+
+
+.footer {
+    background-color: #1e272e;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 270px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+    .search input {
+        width: 90%;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}

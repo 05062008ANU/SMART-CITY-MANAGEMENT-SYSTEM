@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Smart City</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+
+<div class="login-box" id="loginBox">
+    <h2>🔐 Admin Login</h2>
+
+   
+    <div class="credentials">
+        <p><b>Demo Credentials</b></p>
+        <p>Admin ID: <code>admin</code></p>
+        <p>Password: <code>admin123</code></p>
+    </div>
+
+    <input type="text" id="username" placeholder="Enter Admin ID">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+</div>
+
+
+<div class="section hidden" id="dashboard">
+    <h2>📊 City Analytics Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Public Services</h3>
+            <p id="servicesCount">3</p>
+        </div>
+        <div class="card">
+            <h3>Infrastructure Systems</h3>
+            <p>3</p>
+        </div>
+        <div class="card">
+            <h3>Amenities Available</h3>
+            <p>3</p>
+        </div>
+    </div>
+
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

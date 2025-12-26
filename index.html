@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart City Information System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🏙 Smart City Information System</h1>
+    <p>Easy access to city public services, infrastructure & amenities</p>
+</header>
+
+<nav class="nav">
+    <button onclick="showSection('services')">Public Services</button>
+    <button onclick="showSection('infrastructure')">Infrastructure</button>
+    <button onclick="showSection('amenities')">Amenities</button>
+    <a href="admin.html" class="admin-link">Admin</a>
+</nav>
+
+<section class="search">
+    <input type="text" id="searchInput" placeholder="🔍 Search city information..." onkeyup="searchData()">
+</section>
+
+
+<section id="services" class="section">
+    <h2>🏥 Public Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Healthcare</h3>
+            <p>Government hospitals, clinics & emergency ambulance services.</p>
+            <p><b>Availability:</b> 24x7</p>
+            <p><b>Helpline:</b> 108</p>
+        </div>
+
+        <div class="card">
+            <h3>Water Supply</h3>
+            <p>Safe drinking water supply across all city zones.</p>
+            <p><b>Timing:</b> 5:00 AM – 10:00 PM</p>
+            <p><b>Helpline:</b> 1916</p>
+        </div>
+
+        <div class="card">
+            <h3>Electricity</h3>
+            <p>Smart grid system with outage monitoring.</p>
+            <p><b>Availability:</b> 24x7</p>
+            <p><b>Helpline:</b> 1912</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="infrastructure" class="section hidden">
+    <h2>🏗 Infrastructure</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Road Network</h3>
+            <p>Well-maintained smart roads with traffic control systems.</p>
+            <p><b>Status:</b> Operational</p>
+        </div>
+
+        <div class="card">
+            <h3>Public Transport</h3>
+            <p>Metro rail, city buses, e-rickshaws & EV charging stations.</p>
+            <p><b>Status:</b> Active</p>
+        </div>
+
+        <div class="card">
+            <h3>Waste Management</h3>
+            <p>Door-to-door garbage collection and recycling services.</p>
+            <p><b>Status:</b> Daily Service</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="amenities" class="section hidden">
+    <h2>🌳 Amenities</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>City Parks</h3>
+            <p>Green parks, jogging tracks & open gyms.</p>
+            <p><b>Location:</b> All zones</p>
+        </div>
+
+        <div class="card">
+            <h3>Libraries</h3>
+            <p>Public & digital libraries for students and citizens.</p>
+            <p><b>Location:</b> Central zone</p>
+        </div>
+
+        <div class="card">
+            <h3>Sports Complex</h3>
+            <p>Indoor & outdoor sports facilities.</p>
+            <p><b>Location:</b> South zone</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 Smart City Management System</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
